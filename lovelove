@@ -1,0 +1,32 @@
+                         <div class="romantic-frame-1">
+  <img src="https://via.placeholder.com/300x400" alt="Романтичное фото">
+</div>
+
+<style>
+.romantic-frame-1 {
+  display: inline-block;
+  padding: 15px;
+  background: #fff;
+  /* Двойная рамка: тонкая розовая внутри, мягкая тень снаружи */
+  border: 1px solid #fce4ec;
+  border-radius: 10px;
+  box-shadow: 
+    0 0 0 10px #fff, /* Белая прослойка */
+    0 0 25px rgba(255, 182, 193, 0.4); /* Розовое свечение */
+  transition: all 0.5s ease;
+  cursor: pointer;
+}
+
+.romantic-frame-1:hover {
+  box-shadow: 
+    0 0 0 12px #fff, 
+    0 0 35px rgba(255, 105, 180, 0.6); /* Усиление свечения при наведении */
+  transform: translateY(-5px);
+}
+
+.romantic-frame-1 img {
+  display: block;
+  border-radius: 5px;
+  filter: sepia(10%) contrast(95%); /* Легкий эффект винтажной теплоты */
+}
+</style>    
